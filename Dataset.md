@@ -62,4 +62,4 @@ The dataset was used across multiple tools:
 
 The original dataset is available in the main project repository:
 
-`Stock_Market_Data.csv`
+[Stock_Market_Data.csv](https://github.com/Avandika/Stock_Market_Data_Analysis/blob/main/Stock_Market_Data.csv)
