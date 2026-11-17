@@ -46,4 +46,4 @@ The dataset contains 300 records and 12 columns, covering five companies: HDFC, 
 
 ## Repository
 
-[[View the Stock Market Data Analysis Repository](https://github.com/Avandika/Stock_Market_Data_Analysis)](https://github.com/Avandika/Stock_Market_Data_Analysis)
+[[View the Stock Market Data Analysis Repository](https://github.com/Avandika/Stock_Market_Data_Analysis)]
